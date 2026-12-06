@@ -1,16 +1,40 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Vito Andrian</h1>
 
-<!--
-**Vitoandrian/Vitoandrian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Information Technology Enthusiast | Web Developer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Welcome to my GitHub profile!
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Information Technology Graduate
+- 💻 Interested in Web Development
+- 🚀 Currently developing SI-EVENT
+- 📚 Always learning new technologies
+
+### 🛠️ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php,mysql,git,github,vscode" />
+</p>
+
+### 🚀 Featured Project
+
+**SI-EVENT — Sistem Informasi Event Mahasiswa**
+
+A digital platform for discovering and registering for student events at Universitas Sriwijaya.
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Vitoandrian&show_icons=true&theme=tokyonight" />
+</p>
+
+---
+
+<p align="center">
+  Thank you for visiting my profile! ⭐
+</p>
