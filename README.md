@@ -1,19 +1,24 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Vito Andrian - Developer Banner">
+</p>
+
 <h1 align="center">Hi 👋, I'm Vito Andrian</h1>
 
-<h3 align="center">Information Technology Enthusiast | Web Developer</h3>
+<h3 align="center">Web Developer | Technology Enthusiast</h3>
 
 <p align="center">
-  Welcome to my GitHub profile!
+  Passionate about building digital experiences through code and creativity.
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🎓 Information Technology Graduate
-- 💻 Interested in Web Development
-- 🚀 Currently developing SI-EVENT
-- 📚 Always learning new technologies
+- 💻 Focused on Web Development
+- 🚀 Building modern and functional web applications
+- 🌱 Continuously exploring new technologies
+- 🎯 Interested in software development and digital innovation
+- ✨ Turning ideas into meaningful digital solutions
 
 ### 🛠️ Tech Stack
 
@@ -23,9 +28,9 @@
 
 ### 🚀 Featured Project
 
-**SI-EVENT — Sistem Informasi Event Mahasiswa**
+**SI-EVENT — Event Management Platform**
 
-A digital platform for discovering and registering for student events at Universitas Sriwijaya.
+A digital platform designed to help users discover events, register for activities, and manage event participation through an integrated system.
 
 ### 📊 GitHub Statistics
 
@@ -36,5 +41,7 @@ A digital platform for discovering and registering for student events at Univers
 ---
 
 <p align="center">
-  Thank you for visiting my profile! ⭐
+  <b>Thanks for visiting my profile!</b>
+  <br>
+  <i>Build • Code • Innovate</i>
 </p>
